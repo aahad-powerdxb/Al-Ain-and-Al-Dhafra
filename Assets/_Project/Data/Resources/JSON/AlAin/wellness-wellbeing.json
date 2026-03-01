@@ -1,0 +1,26 @@
+{
+  "category": "wellness-wellbeing",
+  "title": "Wellness & Wellbeing",
+  "buttons": [
+    {
+      "name": "Al Ain Oasis",
+      "content": "Take a walk through the shaded pathways and reconnect with nature in the lush greenery of Al Ain Oasis - a peaceful retreat spread across 1,200 hectares in the ‘Green City’ of Al Ain.\n\nLocated just a 90-minute drive from the capital city of Abu Dhabi, it is easy to forget that you are in a desert. This magnificent oasis is a dreamy sight for sore eyes and one of the most beautiful oases Abu Dhabi has. Here you can enjoy a bit of respite from city life and appreciate 147,000 date palm trees, over 100 different varieties of vegetation and relics of the past, like the ancient irrigation system known as falaj. The falaj is an essential piece of the region’s heritage and one of the many reasons why Al Ain is a UNESCO Cultural Site.\n\nAl Ain Oasis is free to enter, and there are many ways to explore and learn about this natural marvel.",
+      "imageStr": "Al Ain Oasis"
+    },
+    {
+      "name": "Telal Resort Al Ain",
+      "content": "Telal Resort Al Ain is a luxurious boutique desert retreat that beautifully blends modern comforts with authentic Emirati hospitality. Nestled within a private wildlife reserve, it offers guests the rare opportunity to observe native animals, experience the serene desert landscape, and witness breathtaking sunsets. The resort features a range of accommodation options, including elegantly designed rooms, luxurious suites, and private tent villas — some with private pools — all showcasing the refined charm of traditional Arabian luxury. Within the resort, guests can explore the captivating Zaman Lawal Heritage Village, immersing themselves in Emirati culture and heritage.\n\nA variety of experiences await, from camel and horse riding to zip-lining, ATV adventures, wildlife safaris, and other heritage-inspired activities. For relaxation and wellness, Telal Resort offers a spa, fitness centre, and both outdoor plunge and semi-covered pools. Culinary experiences are equally rich, with curated dining options featuring local and international dishes made from fresh, locally sourced ingredients. Special packages cater to romantic getaways, family vacations, wellness retreats, and adventure seekers. Guests can also visit the Mohammed Bin Zayed Falconry and Desert Physiognomy School to learn about the ancient art of Arab falconry and its ongoing preservation efforts.",
+      "imageStr": "Telal Resort Al Ain"
+    },
+    {
+      "name": "Green Mubazzarah",
+      "content": "Green Mubazzarah is one of Al Ain’s most beloved natural destinations, known for its lush greenery, hot springs, and scenic mountain views. This tranquil haven offers a perfect blend of relaxation and recreation for visitors of all ages. Green Mubazzarah also features picnic and barbecue areas, playgrounds, walking trails, and cycling paths, making it ideal for families and outdoor enthusiasts alike. Visitors can enjoy paddle boating on the small lake, explore the park’s well-maintained landscapes, or simply relax amidst the greenery and mountain backdrop. Regular cultural events and festivals add a vibrant touch, celebrating Emirati traditions in this peaceful and picturesque setting.",
+      "imageStr": "Green Mubazzarah"
+    },
+    {
+      "name": "Salt Cave",
+      "content": "Salt Cave Al Ain is the UAE’s largest man-made salt cave, containing 16 tonnes of therapeutic salt and offering halotherapy, guided meditation, and massages to help soothe up to 18 different ailments. This tranquil space is a sanctuary of relaxation and healing that provides relief from respiratory conditions and stress to enhance wellbeing and balance the senses.",
+      "imageStr": "Salt-Cave-2-person-in-cave"
+    }
+  ]
+}

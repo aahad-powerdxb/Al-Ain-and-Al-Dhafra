@@ -1,0 +1,16 @@
+{
+  "category": "oryx",
+  "title": "Gazelle & Arabian Oryx",
+  "buttons": [
+    {
+      "name": "Gazelle",
+      "content": "Gazelles are among the most commonly sighted species in Abu Dhabi, thriving across desert landscapes, islands and protected reserves. Several subspecies, including the Arabian and Sand Gazelle, can be observed in the wild and within managed habitats, offering visitors authentic encounters with the emirate’s native wildlife.",
+      "imageStr": "AlAin CamelMarket"
+    },
+    {
+      "name": "Arabian Oryx",
+      "content": "The Arabian oryx, once declared extinct in the wild, has been reintroduced successfully across Abu Dhabi through dedicated breeding and release programmes. Today, healthy herds roam in protected reserves within Al Dhafra Region and Sir Bani Yas Island, showcasing one of the wider region’s most important conservation achievements.",
+      "imageStr": "Al Jahili Fort"
+    }
+  ]
+}

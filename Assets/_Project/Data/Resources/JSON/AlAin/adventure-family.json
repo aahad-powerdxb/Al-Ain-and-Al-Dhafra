@@ -1,0 +1,51 @@
+{
+  "category": "adventure-family",
+  "title": "Adventure & Family Attractions",
+  "buttons": [
+    {
+      "name": "Al Ain Zoo",
+      "content": "Al Ain Zoo was established by the late Sheikh Zayed bin Sultan Al Nahyan in 1968 and is one of the most important and diverse tourism attractions on both local and global levels. As the largest zoo of its kind in the Middle East, and for more than 50 years home to over 4,000 animals across 200 species, it has continued to convey the pioneering vision of the late Sheikh Zayed, demonstrating his keenness to preserve wildlife in the United Arab Emirates by protecting the environment and sustaining its resources in accordance with the best global standards.\n\nServing as a centre for endangered species conservation, Al Ain Zoo has achieved remarkable success in breeding desert antelopes and gazelles, most notably the endangered Arabian Oryx, reaffirming its vital role in safeguarding biodiversity and supporting regional and global conservation efforts.",
+      "imageStr": "Al Ain Zoo"
+    },
+    {
+      "name": "Al Ain Adventure",
+      "content": "Al Ain Adventure is the region’s premier land and water adventure park, uniquely set at the base of Jebel Hafeet in Al Ain. It combines thrilling experiences, natural landscapes, and world-class facilities in one destination. Home to the Middle East’s first man-made whitewater and surf facility, the park offers high-adrenaline activities like rafting, kayaking, surfing, and tubing — all in expertly designed, safe environments. The park provides activities for every age and skill level, with certified coaches and tailored sessions to enhance your adventure. Visitors can also enjoy a range of land-based experiences, including off-road 4x4 tracks, obstacle courses, and overnight stays at eco-lodges or Campers Village under the stars. Al Ain Adventure serves as a training ground for elite athletes and tactical rescue teams, with purpose-built facilities designed for performance, endurance, and team building. It also features family-friendly attractions like the Oasis Island, wave pool, and customizable events, making it a must-visit for thrill-seekers, families, schools, and corporate groups alike.",
+      "imageStr": "Al Ain Adventure"
+    },
+    {
+      "name": "Jebel Hafit Desert Park",
+      "content": "Pack a sense of adventure and get ready to immerse yourself in the rich history and incredible landscapes at the one-of-a-kind Jebel Hafit Desert Park in Al Ain, Abu Dhabi’s lush garden city about one and a half hours away from the capital.\n\nOccupying a nine-kilometre stretch at the base of the craggy Jebel Hafit mountain, Abu Dhabi’s tallest peak, visitors can explore the family-friendly park’s majestic natural surroundings on a hike, mountain bike, horse or camel and discover fascinating archaeological and historical remains that tell enchanting stories of this unique area’s ancient habitation. Archaeological remains include remnants of the Neolithic period from 8,000 years ago, to the 5,000-year-old Jebel Hafit Tombs excavated in 1959 at the request of the late Sheikh Zayed bin Sultan Al Nahyan, Founding Father of the United Arab Emirates.",
+      "imageStr": "Jebel Hafit Desert Park"
+    },
+    {
+      "name": "Hili Fun City",
+      "content": "Situated in Abu Dhabi’s garden city, about one and a half hours from the capital, this Al-Ain based flagship family entertainment destination has been a firm favourite since opening in 1985 when it became the Arabian Gulf region’s first theme park.\n\nThe modernised and renovated park boasts 25 attractions for all ages, a family show amphitheatre and picnic and play areas. It’s also home to an ice rink, which costs AED 10 to enter. The all-inclusive park price of AED 60 from Thursday to Sunday and AED 30 on Tuesdays and Wednesdays covers entry to the park and 25 attractions. Admission is free for children measuring 0.89 metres (35 inches) and less. The park is closed on Mondays (unless a public holiday falls on Monday)",
+      "imageStr": "Hili Fun City"
+    },
+    {
+      "name": "Al Ain Sportplex",
+      "content": "Al Ain Raceway & Sportplex is a vast 1.6km Al Ain Raceway, acclaimed as Arabia’s largest go-karting track. Recognised as a state-of-the-art international karting facility, the Raceway delivers pulse-racing karting with its world-leading, fully floodlit circuit. Tailored for novices and seasoned drivers alike, the track boasts several unique configurations, ensuring an adrenaline-pumping ride. But the thrills don’t end with karting alone. Beyond the Raceway, the Sportplex's many activities include drifting, cricket, soccer, paintball, remote controlled cars and planes, festivals and events and so much more!",
+      "imageStr": "Al Ain Sports Plex"
+    },
+    {
+      "name": "Al Ain Equestrian and Shooting Club",
+      "content": "Al Ain Equestrian and Shooting Club is a premier sports and leisure destination in Al Ain, established in 2007. Renowned for its world-class facilities, expert training, and vibrant community of sports enthusiasts, the club has grown to become one of the leading sports resorts in the United Arab Emirates. The club features an 18-hole championship golf course designed to international standards, offering a challenging yet enjoyable experience for golfers of all levels.\n\nIts equestrian facilities include modern stables, spacious riding arenas, and comprehensive training programs for riders of all abilities, while the state-of-the-art shooting range provides a safe and controlled environment for archery and clay pigeon shooting. In addition to these core activities, the club also offers tennis courts, rugby and cricket fields, a swimming pool, and a fully equipped fitness centre.\n\nVisitors can enjoy a variety of dining options that cater to all tastes, ensuring a pleasant culinary experience. Throughout the year, it hosts numerous events and competitions, drawing participants and spectators from across the region and reinforcing its status as a hub for sports, recreation, and community spirit.",
+      "imageStr": "Al Ain Equestrian, shooting and Golf Club"
+    },
+    {
+      "name": "RV Park",
+      "content": "Al Ain’s dedicated RV Park offers large spaces to accommodate camping carts of all sizes, in proximity to a range of recreational and tourist activities. It provides an attractive area for visitors which are suitable for camping by launching the first camping sites in Al Ain city in order to spend a distinct desert camping experience and enjoy the winter atmosphere in the city.",
+      "imageStr": "RV Park-2"
+    },
+    {
+      "name": "Hazza Bin Zayed Stadium",
+      "content": "Hazza Bin Zayed Stadium is a landmark sports facility located in the heart of Al Ain, renowned for hosting major football matches, international tournaments, concerts, and public events. Serving as a central hub for sports and entertainment in the city, the stadium spans five levels and accommodates over 25,000 spectators, making it one of the largest and most advanced stadiums in the UAE. It is the official home of Al Ain Football Club, one of the region’s most successful football teams. Designed with a blend of modern and traditional influences, the stadium’s architecture features an iconic roof inspired by palm fronds, symbolizing Emirati heritage while providing shade and enhancing the overall fan experience. Its world-class facilities include VIP suites, media centres, press conference halls, and FIFA-standard training grounds, catering to both local and international teams and media coverage. Adjacent to the stadium is Al Ain Square, a vibrant mixed-use development that complements the stadium’s activities with a mix of residential, commercial, and hospitality offerings—including a hotel, restaurants, cafés, offices, and retail shops. Together, Hazza Bin Zayed Stadium and Al Ain Square have transformed the area into a dynamic destination for residents, tourists, and sports enthusiasts, offering a seamless blend of lifestyle, business, and entertainment within one urban zone.",
+      "imageStr": "Hazza Bin Zayed Stadium"
+    },
+    {
+      "name": "Emirates Falcons Aviation",
+      "content": "Did you ever dream of soaring high above the desert like a falcon? Discover the Arabian desert from new heights and enjoy a bird’s-eye view of Al Ain’s breathtaking beauty, with Emirates Falcons Aviation, a private airfield and flying club.\n\nEmirates Falcons Aviation offers unforgettable adventures, with a diverse range of Ultralight Aviation experiences, including Light Sport Aircraft, Paramotors, and Powered Parachutes (Trikes).  Whether you’re a beginner or experienced, explore the training programmes to gain the essential knowledge, skills and hands-on experience to safely fly different types of aircraft.\n\nFrom the moment you take to the skies, you’ll be captivated by Al Ain’s golden dunes, lush oases, and rugged mountains come alive beneath you. The company’s state-of-the-art facilities and instructors can ensure every flight is a unique and exhilarating experience.",
+      "imageStr": "Emirates Falcons Aviation"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "category": "adventure-family",
+  "title": "Adventure & Attractions",
+  "buttons": [
+    {
+      "name": "Al Dhafra Fort",
+      "content": "Built in 2017, Al Dhafra Fort honours the tribes that once defended this region. The structure's design not only pays homage to the historical architectural style but preserves it for future generations to remember.\n\nInside, you will find captivating artefacts and stories of the families and tribes that have called this land home for centuries. Explore halls to discover traditional customs and gain insight into the desert way of life.\n\nLocated at the helm of Al Dhafra, this area of Abu Dhabi is home to many forts and castles. It covers over 70 percent of the emirate, making it the largest region in Abu Dhabi.\n\nDid you know that Al Dhafra was once completely submerged beneath the ocean, eventually rising above ground over the span of 25 million years? ",
+      "imageStr": "Al Dhafra Fort"
+    },
+    {
+      "name": "Mirfa Beach",
+      "content": "This stunning spot is one of Abu Dhabi’s best-kept secrets. Home to the Al Dhafra Watersports Festival, this is the Al Dhafra area’s only developed beach. It's almost never crowded and there is a small town nearby where you can buy supplies for a night of camping or snacks and games for a day out enjoying the turquoise waters.\n\nThe annual Al Dhafra Watersports Festival, which welcomes visitors to explore this pristine and undiscovered area, brings global watersports champions and local enthusiasts together to take part in adrenaline-fuelling competitions such as kiteboarding, wakeboarding and surf-ski kayaking. Camping facilities are provided for participants and visitors, with live evening entertainment, kids’ play areas and a Sunset Souk (market) available.",
+      "imageStr": "Mirfa Beach"
+    },
+    {
+      "name": "Dune Bashing",
+      "content": "Dune bashing is an exhilarating sport where 4x4 vehicles navigate the curves of the soft sands at different speeds, driven by an experienced guide. It is a thrilling desert adventure activity that provides an adrenaline rush as you climb and descend sand dunes at changing speeds. In this adventure across the desert's majestic sands, you'll be in a 4x4 vehicle, driven by skilled operators, zipping over dunes for a thrilling experience. It's like a rollercoaster on sand, combining speed, excitement, and scenic views. For comfort, wear light, casual clothes and closed shoes.",
+      "imageStr": "Dune Bashing"
+    },
+    {
+      "name": "Falcon and Saluki Shows",
+      "content": "The award-winning Qasr Al Sarab Desert Resort by Anantara, which lies amidst the towering dunes of the Liwa Desert at the entrance to the famed Empty Quarter (Rub al Khali), has a variety of memorable activities. These include desert walks, tours to the nearby Liwa Oasis, dawn yoga amid the dunes, camel trekking, desert drives, archery, fat biking on bicycles which have 4.8-inch wide tyres that can be deflated to tackle the enormous dunes which surround the resort, horse riding and a falcon and Saluki (desert hunting dog) show.\n\nTwice-daily falcon and Arabian Saluki (desert hunting dog) shows allow you to learn more about traditional Saluki hunting and the ancient sport of falconry, both of which have been practised for thousands of years in the UAE. This cultural experience sees four falcons going through their paces, ‘swooping’ for tempting prey, with a Saluki couple made up of Reesha (which means feather) and Raddad (which means defender) racing for bait.\n\nFalcons are a cultural symbol of the UAE, thanks in part to their skill and characterful personalities. In fact, falcons and falconry have been connected to Emirati culture for centuries. This bird of prey played a vital role in Bedouins’ (nomadic Arab people) lives, with falcons hunting Bustard and Curlew birds and other animals for food. Salukis, meanwhile, are known for their incredible speeds of up to 75km/h, intelligence and stamina, traits that make them perfect hunting companions. One of the world’s oldest dog breeds, Salukis historically travelled throughout the Middle East and along the Silk Route with caravans and nomadic tribes.",
+      "imageStr": "Falcon & Saluki Shows"
+    },
+    {
+      "name": "Mugheirah Bay Waterfront",
+      "content": "In Al Dhafra, where the desert meets the sea, lies the iconic Mugheirah Bay. Home to a rich selection of retail, leisure and lifestyle experiences, this destination has everything you need for entertainment.\n\nPull up a waterfront table at any of the excellent eateries and enjoy unmatched views of the surrounding natural habitat. Go on an adventure at the bay’s dedicated splash park or lace up your skates and practice your skills at the skate park. Choose from various sports activities and get your fitness on at multi-purpose courts designed for activities including basketball, football and volleyball.\n\nBab Al Nojoum - Al Mugheirah Resort, Al Mugheirah Bay is nestled between natural mangroves and ideal for those looking to escape the city, unwind in nature or push their limits with thrilling activities and experiences.",
+      "imageStr": "Mugheirah Bay Waterfront"
+    },
+    {
+      "name": "Emirates National Auto Museum",
+      "content": "The unique collection of vehicles at the Emirates National Auto Museum is unmissable for any car lover visiting Abu Dhabi. The pyramid-shaped car museum is located in Al Dhafra, just a 45-minute drive from Abu Dhabi city, and is home to over 200 cars owned by His Highness Sheikh Hamad Bin Hamdan Al Nahyan.\n\nThere are plenty of photo opportunities even before you step into the museum, like the retired passenger jet and world’s largest model jeep parked outside. Inside the museum, you’ll find a collection of off-road vehicles, classic American cars and the Sheikh's Mercedes rainbow collection. Fans of the BBC television programme Top Gear will notice some familiar cars too.",
+      "imageStr": "Emirates-National-Auto-Museum-06"
+    },
+    {
+      "name": "Tel Moreeb",
+      "content": "Situated in Abu Dhabi’s majestic Al Dhafra region, Tel Moreeb is considered by many to be the world's tallest sand dune, at over 300 metres high, with its 50-degree incline making it a prime destination for motorsports enthusiasts.\n\nEvery February, the region's most powerful four-wheel drives, quad bikes and dirt bikes compete in the Moreeb Hill Climb event, which is part of the Liwa International Festival. It's well worth the trip to Al Dhafra to check this out, especially if you’re looking for an authentic Abu Dhabi experience. The large flat area at the dune’s base is dedicated to competitors and spectators.",
+      "imageStr": "Tel Moreeb"
+    }
+  ]
+}

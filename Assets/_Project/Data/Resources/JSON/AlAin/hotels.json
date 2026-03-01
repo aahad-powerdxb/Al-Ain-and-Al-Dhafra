@@ -1,0 +1,106 @@
+{
+  "category": "hotels",
+  "title": "Hotels",
+  "buttons": [
+    {
+      "hotelSection": "5 Star",
+      "items": [
+        {
+          "name": "Al Ain Rotana",
+          "content": "Al Ain Rotana is a five-star hotel situated in the heart of Al Ain, offering the best of international service standards combined with Arabian luxury. With 242 elegant rooms, suites, studio, villas and chalets, this hotel promises unmatched comfort for its guests. Equipped with six restaurants, bars, and cafés, including Trader Vic's, each offers its own unique ambience while serving an array of culinary treats that will surely satisfy your appetite.\n\nZayed Bin Sultan Street, Al Jahili, Al Ain\n\n+971 3 754 5111",
+          "imageStr": "Al Ain Rotana"
+        },
+        {
+          "name": "Alberni Jebel Hafeet Hotel & Resort",
+          "content": "Alberni Jabal Hafeet Hotel Al Ain provides accommodation with an outdoor swimming pool, free private parking, a fitness centre and a garden. Featuring a kids’ club, this property also provides guests with a restaurant, a water park and a children’s play area. The accommodation features room service, a 24-hour front desk and currency exchange for guests.\n\nJebel Hafit, Al Ain\n\n+971 3 716 0222",
+          "imageStr": "Alberni Hotel"
+        },
+        {
+          "name": "Ayla Grand Hotel",
+          "content": "Conveniently located inside the luxurious Bawadi Mall, the Ayla Hotel is a favourite of both business visitors and tourists visiting Al Ain. The hotel and mall are located only five minutes from the town centre on Mezyad Road. Guests staying at the property can gear up for a day of shopping or soak up some culture while visiting the neighbouring camel market.\n\nNear Al Ain Mall, Ottoman bin Affan Street,\n\nCentral District, Al Ain.\n\n+971 3 705 1111",
+          "imageStr": "Alya Grand Hotel"
+        },
+        {
+          "name": "Danat Al Ain Resort",
+          "content": "Danat Al Ain Resort is a unique destination that features 160 spacious rooms with breathtaking views of the hotel garden and swimming pools, 36 spacious and comfortable suites, as well as 19 furnished villas with private access.\n\nAl Salam Street, Al Ain, UAE\n\n+971 3 704 6000",
+          "imageStr": "Danat-Al-Ain-Resort---Pool-2"
+        },
+        {
+          "name": "Four Points by Sheraton",
+          "content": "A stylish five-star hotel located in Al Ain’s popular Hili district, just 15 minutes from the city centre. Ideal for business or leisure travellers, the property provides direct access to Hili Mall, while the city’s world-famous archaeological sites and tourism attractions are close by.\n\nBaniyas Street 117, Al Ain\n\n+971 3 705 3333",
+          "imageStr": "Four Points Sheraton Al Ain"
+        },
+        {
+          "name": "Telal Resort Al Ain",
+          "content": "Telal Resort is set amidst an Arabian oasis on the outskirts of Al Ain city, in the vast landscape of Remah Desert, once home to the nomadic Bedouin tribes of the Emirates. This boutique resort consists of ten accommodations at Zaman Lawal Heritage Village, effortlessly combining luxury and Emirati architecture.\n\nRemah, Al Ain\n\n+971 3 702 0000",
+          "imageStr": "Telal Resort Al Ain"
+        }
+      ]
+    },
+    {
+      "hotelSection": "4 Star",
+      "items": [
+        {
+          "name": "Al Bada Resort",
+          "content": "Since 2007, Al Bada Hotel & Resort has been providing exceptional hospitality services. Located in the heart of the desert, the property has expanded its services to include luxurious amenities and a wide range of activities for guests to enjoy.\n\nAl Nahel Road, Bida Bint Saud, Al Ain\n\n+971 3 765 0039",
+          "imageStr": "01_al_bada_resort"
+        },
+        {
+          "name": "All Seasons Hotel",
+          "content": "This 4-star hotel near the city centre is your home away from home in Al Ain, the ideal place for travellers seeking the perfect getaway for a new level of rest and relaxation.\n\nKhalifa Bin Zayed Street, Al Muwaij'i,\n\nShareat Al Muwaiji, Al Ain\n\n+971 3 746 0300",
+          "imageStr": "All Seasons"
+        },
+        {
+          "name": "Aloft Al Ain",
+          "content": "Aloft Al Ain is a stylish retreat in the heart of Al Ain city. Travellers looking for a lively atmosphere and upbeat design will find it an ideal place to stay. Stepping out of the hotel, visitors can savour the leisurely pace of life in the traditional Emirati city and take in the beauty of charming markets, ancient forts and natural wonders.\n\nAl Ain Square, Al Tiwayya,\n\nAl Ain\n\n+971 3 713 8888",
+          "imageStr": "Aloft Al Ain"
+        },
+        {
+          "name": "Ayla Bawadi Hotel",
+          "content": "Conveniently attached to the luxurious Bawadi Mall, the Ayla Bawadi Hotel is the perfect solution for both business guests and tourists, offering shopping, culture and blissful relaxation.\n\nZayed Bin Sultan Street, Bawadi MallArea,\n\nMayzad, Al Ain\n\n+971 3 703 0111",
+          "imageStr": "Ayla Bawadi Hotel lobby"
+        },
+        {
+          "name": "Oryx Grand Hotel Jebel Hafeet",
+          "content": "A unique resort located 3,000 feet up the Jebel Hafit mountain, the Oryx Grand Hotel Jebel Hafeet features 124 rooms and suites with spectacular views. The hotel offers ultimate comfort and tranquillity in a quiet mountain setting with impressive views – a great option for vacationing families and couples.\n\nJebel Hafit, Al Ain\n\n+971 3 704 6888",
+          "imageStr": "Oryx Grand Hotel"
+        },
+        {
+          "name": "Radisson Blu Hotel & Resort, Al Ain",
+          "content": "Set in exotic landscaped gardens, this tranquil escape offers calm and respite in the heart of the oasis city. With three inviting swimming pools, and an abundance of wellness and family experiences, a world of leisure awaits. Originally built for a royal wedding in 1969, the Radisson Blu Hotel & Resort has long been the resort of choice for events in the Emirates.\n\nAl Sarouj District, Al Ain\n\n+971 3 768 6666",
+          "imageStr": "Radisson Bu Resort"
+        },
+        {
+          "name": "Ayla Hotel",
+          "content": "Offering guests 153 guest rooms and suites, Ayla Hotel stands elegantly in the heart of Al Ain as the new face of luxury in the local hotel industry. Surrounded by shopping centres, entertainment venues and leisure activities, the property is ideally suited for both business and leisure travellers.\n\nThe hotel, situated in a bustling locality of the Garden City, is part of the stylish Ayla Commercial Complex comprising of shops and government offices. It features comfortable guest rooms, a well-equipped health club, multi-cuisine food-and-beverage outlets and state-of-the-art meeting facilities.\n\nAyla Restaurant is the hotel's all-day dining restaurant where chefs cook up mouth-watering dishes from all around the world. Guests can unwind after a long business day or just get together with friends to share a cup of coffee and quick bites at the Tamra café.\n\nAyla Hotel has lined up fabulous accommodation packages to suit the whole family, complemented by trips to legendary Al Ain attractions, such as Jebel Hafit, the Al Qattara Arts Centre, the breathtaking Al Ain Oasis, the Al Ain National Museum and Al Ain Zoo, or the prehistoric tombs at Hili Archaeological Park − known to be over 4,000 years old. Thrill-seekers can enjoy water sports at Wadi Adventure, aim for the bull's eye at the Al Ain Golf Club shooting range or enjoy a great day out with kids in Hili Fun City.\n\nKhalifa Bin Bin Zayed Al Awwal Street,\n\nAl Ain\n\n+971 3 705 1444",
+          "imageStr": "Ayla Hotel"
+        }
+      ]
+    },
+    {
+      "hotelSection": "Additional Accommodation",
+      "items": [
+        {
+          "name": "Al Massa Hotel Apartments",
+          "content": "Located 10 minutes from both Al Ain International Airport and downtown Al Ain, the hotel apartments feature a large kitchen fitted with stove, fridge and washing machine. Guests can also request laundry and dry-cleaning services at the front desk.\n\nAl Jahili, Al Ain\n\n+971 3 755 5254",
+          "imageStr": "Al Massa Hotel Apartments"
+        },
+        {
+          "name": "Green Mubazzarah Chalets",
+          "content": "This green expanse at the foot of Jebel Hafit is a spectacle that showcases the rich natural reserves of Al Ain. A popular hotspot for picnics and family outings, the Green Mubazzarah is packed with families out enjoying the sun, adventurers trekking up the mountain and campers who spend the night in tents at the base.\n\nGreen Mubazzarah, Al Zahker Road, Al Ain\n\n+971 3 713 0300",
+          "imageStr": "Green-Mubazzarah-Chalets-001"
+        },
+        {
+          "name": "Amar – Luxury Desert Ecolodge",
+          "content": "At the heart of Amar, you'll discover an exclusive collection of 10 spacious Deluxe Tents, each offering panoramic views of the golden dunes that stretch as far as the eye can see. The names of the tents vary between Arabic and European influences, all inspired by the desert, such as: Aura, Eden, Mirage, Rimal, Layali, Sahara, Safar, Nour, Dune, and Zaman. Thoughtfully designed with elegant interiors, natural textures, and modern comforts, every tent features a cozy seating area, a private ensuite bathroom with a walk-in shower, and a furnished terrace—your personal vantage point to witness the magic of the desert. The Amar - Luxury Desert Ecolodge is operational from September to April.\n\nAl Ajban, Al Ain\n\n+971 56 522 7094",
+          "imageStr": "Amar Eco Lodge"
+        },
+        {
+          "name": "Pura Eco Retreats",
+          "content": "Glamping Redefined - Pura Eco Retreats was founded in the United Arab Emirates in 2020 amidst global shifts and a renewed appreciation for Mother Earth. In this pivotal year, the seed of an idea inspired by nature’s untouched wonders and our forefathers’ deep-rooted connections grew into a living, breathing sanctuary where people could disconnect from the digital and reconnect with themselves.\n\nLocated at the Jebel Hafit Desert Park, nestled at the base of Jebel Hafit mountain, Abu Dhabi’s highest peak, is a site of significant UNESCO importance. This distinction is not merely for its breathtaking natural landscapes but also for the historical and archaeological significance that it holds. The park serves as a window into the past, offering insights into the lives of the region’s ancient inhabitants through its fascinating archaeological sites. These sites are integral in understanding the human occupation of this desert landscape over thousands of years, making Jebel Hafit Desert Park a crucial location for both natural and historical heritage.\n\nJebel Hafit, Al Ain\n\n+971 50 383 7878",
+          "imageStr": "Pura Eco Retreats"
+        }
+      ]
+    }
+  ]
+}

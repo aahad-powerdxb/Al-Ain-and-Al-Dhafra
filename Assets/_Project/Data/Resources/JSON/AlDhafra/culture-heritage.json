@@ -1,0 +1,41 @@
+{
+    "category": "culture-heritage",
+    "title": "Culture & Heritage",
+    "buttons": [
+      {
+        "name": "Al Dhafra Fort",
+        "content": "Built in 2017, Al Dhafra Fort honours the tribes that once defended this region. The structure's design both pays homage to the historical architectural style and preserves it for future generations. Inside, you will find captivating artefacts and stories of the families and tribes that have called this land home for centuries. Within its halls, discover customs and traditions and gain insight into the desert way of life. The fort is considered the gateway to Al Dhafra Region, the largest region in Abu Dhabi, covering more than 70 percent of the emirate.",
+        "imageStr": "Al Dhafra Fort"
+      },
+      {
+        "name": "Delma Museum",
+        "content": "Located on Delma Island, 42km off the coast of Abu Dhabi, Delma Museum is home to archaeological treasures spanning 7,000 years, including artefacts from the island's pearl trading heyday. Built around the turn of the 20th century, it was once the home and the base of commercial operations for the well-known pearl merchant Mohammed bin Jassim Al Muraikhi.",
+        "imageStr": "Delma Museum"
+      },
+      {
+        "name": "The Church and Monastery of Sir Bani Yas Island",
+        "content": "The church and monastery of Sir Bani Yas Island were discovered after being buried for centuries and are evidence of early Christianity in the Middle East. With the buildings dating to the 7th and 8th centuries CE, hundreds of artefacts found at the site reveal that the people there used the sea for food and also kept cattle, sheep and goats. Glass and ceramic objects indicate that the inhabitants of the settlement traded widely across the Arabian Gulf and into the Indian Ocean.",
+        "imageStr": "The Church and Monastery of Sir Bani Yas Island"
+      },
+      {
+        "name": "Mezaira’a Fort",
+        "content": "A key landmark within the Liwa Oasis, Mezaira'a Fort is a historic 19th-century mud-brick fortress which served as a vital defensive structure and headquarters for the Al Nahyan family, helping them to monitor the region.",
+        "imageStr": "Mezaira’a Fort"
+      },
+      {
+        "name": "Qutuf Fort",
+        "content": "Located within the Liwa Oasis, Qutuf Fort's role was to guard the southern approaches to the surrounding settlements and their nearby palm groves.",
+        "imageStr": "Qutuf Fort"
+      },
+      {
+        "name": "Liwa Oasis",
+        "content": "Liwa Oasis is located about 240 km southwest of Abu Dhabi City on the edge of the Empty Quarter (Rub' Al Khali), the largest continuous sand desert in the world. This historic, crescent-shaped cluster of villages is known for its towering, 150-metre-high sand dunes and lush palm groves. As the ancestral home of the UAE's ruling Al Nahyan family, it offers a deep cultural experience, featuring ancient forts, traditional Bedouin life, and desert activities like dune bashing, camping, and visiting the massive Moreeb Dune, the highest in the UAE.",
+        "imageStr": "Liwa Oasis"
+      },
+      {
+        "name": "Dhafeer Fort",
+        "content": "Dhafeer Fort in Liwa Oasis is a historic landmark built in 1915 by the Bani Yas tribe, showcasing traditional mud-brick architecture and offering a glimpse into Abu Dhabi’s past.",
+        "imageStr": "Dhafeer Fort"
+      }
+    ]
+  }

@@ -1,0 +1,101 @@
+{
+  "category": "hotels",
+  "title": "Hotels",
+  "buttons": [
+    {
+      "hotelSection": "5 Star",
+      "items": [
+        {
+          "name": "Qasr Al Sarab Desert Resort by Anantara",
+          "content": "Just 90 minutes from Abu Dhabi, the magnificent Qasr Al Sarab Desert Resort by Anantara is set within the famed Liwa Desert and is a luxurious escape steeped in the Empty Quarter's intriguing traditions.\n\nWith sweeping desert views, the beautiful rooms, suites and villas feature warm, earthy interiors accented by locally hand-crafted furnishings.\n\nGuests are spoilt with a variety of culinary options. Indulge in the richness of indigenous culture with theme nights featuring local performance artists at Al Waha; tuck into fresh seafood and grilled specialities at the tranquil rooftop restaurant, Suhail; cool down with icy treats at the poolside bar; enjoy an afternoon ritual of authentic Arabian coffee and pastries at Al Liwan; savour a refreshing drink and dine by the pool during the day at Ghadeer or lounge around enjoying shisha and a menu of Mediterranean signature dishes by night.\n\nThe Dining by Design feature gives visitors a one-of-a-kind dining experience amidst the golden sand dunes as they are served by private butlers whilst watching a romantic sunset.\n\nThere's also a range of excursions that reflect the region's ancient cultural traditions, including early morning desert walks, falconry, camel treks, archery or mountain biking through scenic routes.",
+          "imageStr": "Qasr Al Sarab Desert Resort by Anantara"
+        },
+        {
+          "name": "Al Dhafra Resort, Vignette Collection, by IHG",
+          "content": "Set on the edge of Abu Dhabi’s breathtaking Empty Quarter. Al Dhafra Resort, Vignette Collection, by IHG is a desert sanctuary that combines natural beauty, cultural heritage, and modern comforts. The resort offers a tranquil escape for families and couples seeking a unique desert experience just a short drive from the city—only 1.5 hours from Abu Dhabi city and 3 hours from Dubai. Surrounded by golden sand dunes and a serene oasis, guests can disconnect from the bustle of everyday life and reconnect with nature and themselves.",
+          "imageStr": "Al Dhafra Resort"
+        },
+        {
+          "name": "Desert Islands Resort & Spa by Anantara",
+          "content": "Just 250km west of Abu Dhabi, on the nature reserve of Sir Bani Yas Island, the five-star Desert Islands Resort & Spa by Anantara has a range of lavish rooms, suites and villas, which blend luxurious amenities with rich Arabian touches and sweeping views of the lush surrounding landscape and the Arabian Gulf's sparkling waters.\n\nGuests can explore the hilltops near the coastline and visit picturesque lakes to admire the pink flamingos against the backdrop of clear blue skies. Encounter breathtaking nature and rare free-roaming wildlife with exciting activities adapted to the island's unique geographical traits. Lounge beside the resort's infinity swimming pool, or treat yourself to a sensuous Anantara Spa journey overlooking the Arabian Gulf.\n\nNature-inspired activities are part of the visitor experience on Sir Bani Yas Island, such as guided nature and wildlife drives, mountain biking, kayaking, sailing, cruising, hiking, snorkelling, falconry and archery. Riding lessons are offered at the Sir Bani Yas Stables equestrian facility, and you can also join an archaeological site tour to marvel at the uncovered remains of an early Christian monastery. A watersports centre also opened at the resort, with diving facilities and classes.",
+          "imageStr": "Desert Islands Resort & Spa by Anantara"
+        },
+        {
+          "name": "Danat Jebel Dhanna Resort",
+          "content": "On Abu Dhabi's western coastline, between the desert landscape and the waters of the Arabian Gulf, this beachfront resort is approximately 220 kilometres from the UAE capital. It overlooks 800 metres of pristine private beach and is an ideal destination for weekend getaways, romantic breaks or a family holiday.\n\nClose to Sir Bani Yas Island, a wildlife reserve that guests can visit, the hotel has a superb range of amenities – from exceptional restaurants and bars to a state-of-the-art gym, a sauna, squash court, tennis court and other fitness facilities. In addition, the two floodlit tennis courts and lavish swimming pool ensure the resort is perfect for sporty times – as well as for those who just want to unwind.\n\nThe resort's luxuriously designed guest rooms and private waterfront villas are perfect for leisure or business travellers, with a comprehensive range of conferencing facilities for groups wanting to escape the buzz of the city. Interested parties can easily request a proposal through the resort's website.",
+          "imageStr": "Danat Jebel Dhanna Resort"
+        },
+        {
+          "name": "Anantara Sir Bani Yas Island Al Sahel Villa Resort",
+          "content": "In the heart of the island's Arabian Wildlife Park, this one-of-a-kind villa resort is a luxury hideaway from which guests can explore open savanna. Accessible only by 4x4, the 30 Al Sahel villas – some with private plunge pools – are set beneath thatched-roofs, and offer luxury amenities with traditional and authentic touches, as well as high levels of elegance and comfort. The resort's signature dining venue, Savannah Grill – a luxurious safari lodge – serves a contemporary combination of Western favourites and African specialities. Al Sahel guests can also choose between other dining options, and enjoy the nature and wildlife drives and water sports activities operated by the resort's sister Anantara properties, Desert Island Resort & Spa, and Al Yamm Villa Resort. Most notably, guests staying on the secluded Sir Bani Yas island resort can be sure to encounter the free-roaming wildlife in the Arabian nature park, and can admire flocks of flamingos gracing the mangrove lagoon. Those who want to truly unwind can experience luxurious pampering with Anantara Spa rituals, while adventure-seekers can choose Arabian activities including archery and falconry.",
+          "imageStr": "Anantara Sir Bani Yas Island Al Sahel Villa Resort"
+        },
+        {
+          "name": "Anantara Sir Bani Yas Island Al Yamm Villa Resort",
+          "content": "An exclusive, intimate island experience featuring one- and two-bedroom villas in a private setting on beautiful white sand overlooking the Arabian Gulf. Inspired by traditional Arabic fishing and pearl-diving villages and their barasti (palm frond) houses, the 30 Al Yamm villas – some with private plunge pools – are sustainably built, designed to complement the island's delicate ecosystem and with additional views across a mangrove-filled salt-water lagoon.\n\nWith three Anantara resorts on Sir Bani Yas Island, guests can enrich their stay with complimentary transfers between the trio of retreats, giving them the freedom to enjoy all the facilities and pleasures of Anantara Sir Bani Yas Island Resorts, including pampering Anantara Spa rituals, timeless activities such as archery and falconry, a wide range of watersports and, of course, a mouthwatering choice of restaurants.\n\nWith a central lodge featuring a Mediterranean restaurant and lounge, Anantara Sir Bani Yas Island Al Yamm Villa Resort offers you privacy with a dash of luxury. Visitors can also enjoy nature and wildlife drives across the island's Arabian Wildlife Park, scuba diving and mangrove kayaking from the Desert Islands Watersports Centre, or simply relax at the on-site Al Yamm Spa Villa.",
+          "imageStr": "Anantara Sir Bani Yas Island Al Yamm Villa Resort"
+        }
+      ]
+    },
+    {
+      "hotelSection": "4 Star",
+      "items": [
+        {
+          "name": "Western Hotel Madinat Zayed",
+          "content": "Stay close to the serene desert dunes at Western Hotel Madinat Zayed, a boutique resort situated in Abu Dhabi's Al Dhafra region.\n\nImmerse yourself in abundant space, luxurious rooms and suites, inspiring restaurants, and dramatic Arabesque architecture. This oasis of peacefulness combines rustic charm with top-tier hospitality and luxury to bring to life your perfect getaway whilst leading you closer to the Arabian deserts.",
+          "imageStr": "Western Hotel Madinat Zayed"
+        },
+        {
+          "name": "Western Hotel Liwa",
+          "content": "Historic Liwa Oasis, the largest oasis on the Arabian Peninsula, rests at the northern edge of Rub’ Al Khali (the Empty Quarter)—the world's largest uninterrupted desert. Liwa Oasis offers a surreal experience.\n\nExperience a blend of contemporary comfort and timeless desert charm at Western Hotel Liwa, a desert resort ideal for those seeking a unique getaway. Whether you're a nature enthusiast, cultural explorer, or simply in search of relaxation, Western Hotel Liwa is the perfect place to stay during your holiday in Abu Dhabi.",
+          "imageStr": "Western Hotel Liwa"
+        },
+        {
+          "name": "Al Dhafra Beach Hotel",
+          "content": "On the Western coast of Abu Dhabi, 220km from the capital city, this beachfront hotel provides guests with the comfort and privacy of a resort blended with warm Arabian hospitality. Overlooking the Arabian Gulf, the property is popular with businessmen and tourists alike. It has well-furnished guest rooms and is located just minutes away from Ruwais Industrial City, the hub of the emirate's oil and gas industry.\n\nThe hotel offers a well-designed meeting space for 20 people and a Garden Terrace that comfortably seats 500 guests for outdoor events. Visitors can choose from a variety of activities including a fishing trip on a boat, a Sir Bani Yas Island tour or a desert safari. Guests also have access to a relaxing day at the Body & Soul Recreation Club in the adjacent Danat Jebel Dhanna Resort, which is a three-minute walk from the property.\n\nThe Dhafra Beach Hotel has three restaurants that serve mouth-watering Arabian dishes while live music and performances keep guests entertained. Car rental and barbershop services are available along with high-speed WiFi in the lobby and all rooms. Currency-exchange services are also provided by the hotel.",
+          "imageStr": "Al Dhafra beach hotel"
+        },
+        {
+          "name": "Remal Hotel",
+          "content": "Remal Hotel & Villas is a modern, deluxe hotel located in the heart of Al Dhannah City, offering guests a full-service hotel experience with all the comforts of home. Conveniently positioned close to the Al Dhannah Mall and the city’s business district, the hotel features plush rooms, fine dining, a refined atmosphere, and flexible, fully-equipped event spaces for meetings and occasions — ideal for both business and leisure travellers.",
+          "imageStr": "Remal Hotel"
+        },
+        {
+          "name": "Beach Bay",
+          "content": "Beach Bay Hotel Mirfa, managed by Edge by Rotana, is a deluxe hotel apartment property set along the Al Mirfa coastline. The hotel offers 76 spacious studios and one- to three-bedroom apartments with fully equipped kitchens, dining areas, and sweeping sea views, designed for long-term stays or weekend getaways. Facilities include a private beach, waterfront swimming pool, gym, sauna, and on-site dining options serving international cuisine with sea views",
+          "imageStr": "beach bay hotel"
+        }
+      ]
+    },
+    {
+      "hotelSection": "3 Star",
+      "items": [
+        {
+          "name": "Western Hotel Ghayathi",
+          "content": "Discover tranquillity at Ghayathi's newest sanctuary, Western Hotel Ghayathi, where premium hospitality meets serene surroundings. Explore the Arabian essence with desert drives and unwind in luxurious rooms, inspiring dining experiences, and captivating Arabesque architecture.\n\nWestern Hotel Ghayathi is the ideal destination for a comfortable stay, regardless of your travel purpose.",
+          "imageStr": "Western Hotel Ghayathi"
+        },
+        {
+          "name": "Mirfa Hotel",
+          "content": "The Mirfa Hotel is set in a 40-acre lush landscaped island in the historic fishing town of Mirfa, in Abu Dhabi's westernmost region – Al Dhafra. Overlooking the gorgeous Arabian Gulf, the hotel has a wide range of cuisine, entertainment, and watersports adventures for guests to experience.\n\nAbout an hour's drive from Abu Dhabi city, the hotel offers well-appointed Deluxe rooms, and Executive and Royal suites all including a minibar, large LCD television, extensive choice of satellite channels, in-room safe, free unlimited WiFi and 24-hour room service.\n\nWith private sea-facing balconies, every guest can enjoy breathtaking panoramic Gulf views. Leisure facilities include an outdoor temperature-controlled swimming pool, a children's pool, floodlit tennis courts, a children's playground, and a health club.",
+          "imageStr": "Mirfa Hotel"
+        }
+      ]
+    },
+    {
+      "hotelSection": "Alternative Accommodation",
+      "items": [
+        {
+          "name": "Bab Al Nojoum - Al Mugheirah Resort",
+          "content": "Discover a place where being in touch with the marvels of our environment, adventure and each other are second nature. As Abu Dhabi’s newest enviro-glamping destination, Al Mugheirah Resort is proud to guide campers on a unique journey filled with new experiences made for friends and families alike.\n\nLocated within the Marawah Marine Biosphere Reserve, Bab Al Nojoum - Al Mugheirah Resort offers a unique lifestyle experience in harmony with nature and an exquisite selection of accommodation options including 20 one-bedroom Airstream cabins as well as 10 one-bedroom and 10 two-bedroom cabins. The cabins feature private plunge pools, BBQ facilities and a fire pit. Additionally, the resort has a communal swimming pool, restaurant and café, a bike rental store, 4.5 kilometres of specialised cycling trails, walking and jogging trails and a children’s play area, in addition to an educational centre for visitors, aimed at raising awareness about mangroves and their environmental importance.\n\nYou can also dip your toes into local pastimes such as kite flying at dusk, fishing and horse riding and crafts classes. Al Mugheirah Resort is filled with unique, memory-creating adventures! Spot indigenous wildlife on hiking and biking trails, feel at peace while bird watching with assigned naturalists, hike through the wilderness, enjoy some stargazing or take on the challenge of a nature hunt.",
+          "imageStr": "Bab Al Nojoum - Al Mugheirah Resort )"
+        },
+        {
+          "name": "Bab Al Nojoum Bateen Liwa",
+          "content": "Bab Al Nojoum, renowned for its majestic desert escapes, continues to raise the bar for its guests’ experiences with the introduction of the luxurious new Bateen Liwa. Located on the edge of the Empty Quarter in Abu Dhabi, this world-class resort offers an incomparable encounter with nature’s magnificence.\n\nNestled amidst the rolling sand dunes of the Liwa Desert, the resort features beautiful villas, each equipped with a temperature-controlled private pool and exceptional amenities deeply rooted in Emirati heritage.\n\nWith private patios and BBQ pits, guests can revel in a bespoke getaway with a roster of impressive culinary experiences and exhilarating activities, making Bateen Liwa a distinct destination in the UAE.\n\nOffering a sanctuary in an ocean of dunes, the Bateen Liwa allows guests to relax in palatial one-, two-, or three-bedroom villas with a touch of luxe and sustainability. The luxe villa experience promises a rich retreat, indulging the senses with the serene landscape and uninterrupted views of the desert.",
+          "imageStr": "Bab Al Nojoum Bateen Liwa"
+        }
+      ]
+    }
+  ]
+}

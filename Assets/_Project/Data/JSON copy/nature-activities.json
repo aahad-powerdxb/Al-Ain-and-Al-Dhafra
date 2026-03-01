@@ -1,0 +1,21 @@
+{
+  "category": "nature-activities",
+  "title": "Nature Activities",
+  "buttons": [
+    {
+      "name": "Sir Bani Yas Island",
+      "content": "Take a walk on the wild side and discover the wilderness of Sir Bani Yas Island, one of the eight desert islands of Al Dhafra. This dramatic landscape is home to stunning wildlife, a range of family-friendly adventure activities, five-star boutique hotels, luxury villas, purpose-built stables and historical sites.\n\nThe Arabian Wildlife Park makes up more than half of this incredible island. It's one of the region’s largest wildlife reserves home to more than 17,000 free-roaming animals, including Arabian oryx, gazelles, giraffes, hyenas and cheetahs. Guests can enjoy 4x4 nature and wildlife safaris in specially made vehicles accompanied by expert guides, with the island’s state-of-the-art stables offering a variety of equestrian activities and lessons for the whole family. If you’re looking for a customised tour to explore the island in more detail, Danat Resort Jebel Dhanna, a hotel on the Abu Dhabi mainland, can help you book one.\n\nThe ancient island is also home to the UAE's only discovered Christian monastery, which can be visited during a Desert Islands Resort and Spa Culture Tour. Thought to have been built around 600AD and abandoned in 750AD, the monastery was rediscovered during excavations in 1992.",
+      "imageStr": "Sir Bani Yas Island"
+    },
+    {
+      "name": "Arabian Wildlife Park",
+      "content": "One of the world’s best-kept secrets is Abu Dhabi’s Arabian Wildlife Park, a must-visit natural attraction located on the incredible and often surprising Sir Bani Yas Island. Home to more than 17,000 free-roaming animals, the park - which takes up more than half the island - offers an incredible natural escape ideal for families, couples and solo travellers.\n\nStep up on the park’s safe, purpose-built viewing platforms, made completely from recycled materials, and create life-long memories, up close and personal (at eye-level) with the island’s friendly resident giraffes.",
+      "imageStr": "Arabian Wildlife Park"
+    },
+    {
+      "name": "Desert Islands Watersports Centre",
+      "content": "This centre offers sailing lessons and sunset cruises, as well as diving expeditions and PADI certification. There are also numerous kayaking routes through this area’s non-fishing zone that stretches 8km from the shores of the incredible nature-based wildlife reserve that is Sir Bani Yas Island.\n\nThe waters around this life-giving island are home to a wide variety of marine flora and fauna, much of which is unique to the region, allowing for remarkable snorkelling and diving. The centre also has lecture rooms, a practice pool, a restaurant and grill and a shop.",
+      "imageStr": "Desert Island Water Sports"
+    }
+  ]
+}
